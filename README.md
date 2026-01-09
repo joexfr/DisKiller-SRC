@@ -30,16 +30,15 @@
 ## Contact With Me
 
 - **If you like the tool please follow me**
-- WebSite: [Click Here](https://guns.lol/0xmrjoex)
-- Instagram: [Click Here](https://instagram.com/0xmrjoex) 
-- Youtube: [Click Here](https://youtube.com/@0xmrjoex)
+- [Guns](https://guns.lol/0xmrjoex)
+-  [Telegram](https://t.me/joexfr) 
 
 ## My Discord Servers 
 
-**If you need help or want to report an error join the discord servers bellow** 
+**If you need help or want to report an error join the discord server bellow** 
 
-[SecroFence](https://discord.gg/yuHBQz5Qec)
+[LulzSec Discord](https://discord.gg/mj7fF9S3ZF)
 
-[Raymond Evil](https://discord.gg/sWwCUdsP6A)
+[LulzSec Telegram](https://t.me/LulzSec_T00LS)
 
 ## Enjoy :D
